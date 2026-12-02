@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaPulse Digital | Modern Agency in Lagos</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="light-mode">
+    <header id="navbar">
+        <nav class="container">
+            <div class="logo">NovaPulse<span>Digital</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+                <div class="hamburger"><span></span><span></span><span></span></div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Elevating Brands Through <span>Digital Innovation</span></h1>
+                    <p>Lagos-based agency specializing in high-performance web design, AI automation, and brand strategy for forward-thinking businesses.</p>
+                    <div class="hero-btns">
+                        <a href="#contact" class="btn btn-primary">Start a Project</a>
+                        <a href="#services" class="btn btn-secondary">Our Services</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <h2 class="section-title">Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Web Design</h3>
+                        <p>Bespoke, responsive websites tailored to your brand identity and optimized for conversion.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-robot"></i>
+                        <h3>AI Automation</h3>
+                        <p>Streamline your operations with custom AI solutions and automated workflows that save time.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-bullseye"></i>
+                        <h3>Brand Strategy</h3>
+                        <p>Data-driven strategies to position your brand effectively in the competitive Nigerian market.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Pricing Calculator Section -->
+        <section id="pricing" class="pricing-section">
+            <div class="container">
+                <h2 class="section-title">Interactive Quote Estimator</h2>
+                <div class="calculator-container">
+                    <div class="calculator-options">
+                        <div class="calc-item">
+                            <input type="checkbox" id="service-web" data-price="250000">
+                            <label for="service-web">
+                                <span class="label-text">Web Design & Development</span>
+                                <span class="label-price">from ₦250,000</span>
+                            </label>
+                        </div>
+                        <div class="calc-item">
+                            <input type="checkbox" id="service-ai" data-price="400000">
+                            <label for="service-ai">
+                                <span class="label-text">AI Automation Setup</span>
+                                <span class="label-price">from ₦400,000</span>
+                            </label>
+                        </div>
+                        <div class="calc-item">
+                            <input type="checkbox" id="service-brand" data-price="150000">
+                            <label for="service-brand">
+                                <span class="label-text">Brand Identity Package</span>
+                                <span class="label-price">from ₦150,000</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="calculator-result">
+                        <h3>Estimated Total</h3>
+                        <div class="total-price">₦<span id="total-amount">0</span></div>
+                        <p>Note: Final price may vary based on specific requirements.</p>
+                        <a href="#contact" class="btn btn-primary">Get Exact Quote</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <p>"NovaPulse transformed our online presence. Our new website is stunning and fast!"</p>
+                        <div class="client-info">
+                            <strong>Olamide J.</strong>
+                            <span>CEO, TechVentures Lagos</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"The AI automation they implemented reduced our manual workload by 40%. Highly recommend."</p>
+                        <div class="client-info">
+                            <strong>Chidi O.</strong>
+                            <span>Operations Lead, FinGrow</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Start Your Journey</h2>
+                <div class="contact-wrapper">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="project-type" required>
+                                <option value="" disabled selected>Select Project Type</option>
+                                <option value="web">Web Design</option>
+                                <option value="ai">AI Automation</option>
+                                <option value="brand">Brand Strategy</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Tell us about your project" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                    <div id="form-message" class="hidden">
+                        <div class="success-message">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Message Sent!</h3>
+                            <p>Thank you for reaching out. Our team will contact you within 24 hours.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">NovaPulse<span>Digital</span></div>
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 NovaPulse Digital. Based in Lagos, Nigeria.</p>
+        </div>
+    </footer>
+    <a href="https://wa.me/2348000000000" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <script src="script.js"></script>
+</body>
+</html>
